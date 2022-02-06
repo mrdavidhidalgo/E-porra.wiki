@@ -19,6 +19,6 @@ Los apostadores que no acertaron al ganador no obtienen ganancias alguna de su a
 
 Donde la probabilidad es un valor entre 0 y 1 que representa la probabilidad de ganar del competidor. Para calcular la ganancia de un apostador se aplica la siguiente fórmula:
 
-![]https://ticsw.github.io/mt1_practicas_guias_proyecto/assets/images/proyecto/apuestas/formula_ganancia.PNG)
+![](https://ticsw.github.io/mt1_practicas_guias_proyecto/assets/images/proyecto/apuestas/formula_ganancia.PNG)
 
 La ganancia de la casa corresponde a la suma de todas las apuestas menos el total pagado a los apostadores que acertaron el ganador por concepto de sus ganancias. Un valor negativo de ganancia de la casa indica que la casa debe colocar dinero adicional para cubrir el total a pagar en las apuestas ganadoras, es decir la casa pierde dinero.
